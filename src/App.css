@@ -1,0 +1,43 @@
+#hour,
+#min,
+#sec{
+    border: 2px solid #fff;
+}
+
+.clock-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Courier New', monospace;
+  font-size: 4rem;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.clock-container span {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 20px 30px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  transition: transform 0.3s ease;
+}
+
+.clock-container span:hover {
+  transform: scale(1.05);
+}
+
+.clock-container::before {
+  content: ':';
+  margin-right: 10px;
+}
+
+.clock-container::after {
+  content: ':';
+  margin-left: 10px;
+}
